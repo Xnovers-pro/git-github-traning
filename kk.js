@@ -1,6 +1,6 @@
 function ddy () {
    console.log("beans")
-   console.log("ok)
+   console.log("ok")
 }
 
 ddy()
